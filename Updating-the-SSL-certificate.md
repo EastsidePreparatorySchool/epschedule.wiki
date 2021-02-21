@@ -1,3 +1,5 @@
+**[Obsoleted by GCP's new SSL management services. Keeping around for now just to be safe, but this can probably be thrown away if we can make it to EOY 2021 without another manual cert update.]**
+
 Having invested a ridiculous amount of time getting this set up the past two years, wanted to write down the specific steps needed to update EPSchedule's SSL cert:
 
 1. Renew the cert on [Namecheap.com](https://ap.www.namecheap.com/domains/domaincontrolpanel/epschedule.com). The new cert will show up in Namecheap as inactive.
