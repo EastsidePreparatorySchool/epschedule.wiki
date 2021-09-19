@@ -1,15 +1,14 @@
-Welcome to the EPSchedule wiki!
+# EPSchedule wiki
 
-Maintainer:
-Kalie Uberti (@kuberti)
+### Maintainer:
+- Kalie Uberti (@kuberti)
 
-Advisors:
-Justin Uberti (@juberti)
-Jonathan Briggs (@JonBriggs)
+### Advisors:
+- Justin Uberti (@juberti)
+- Jonathan Briggs (@JonBriggs)
 
-Emeritus:
-Gavin Uberti (@guberti)
+### Emeritus:
+- Gavin Uberti (@guberti)
 
-All contributors:
-https://github.com/guberti/epschedule/graphs/contributors
+List of all contributors: https://github.com/guberti/epschedule/graphs/contributors
 
