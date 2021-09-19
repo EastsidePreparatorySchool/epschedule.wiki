@@ -1,4 +1,4 @@
 - kuberti: `3445`
 - juberti: `b74d`
-- guberti: `5a7c`?
-- Github Actions: `e3ae`?
+- guberti: `5a7c`
+- Github Actions: `e3ae`
