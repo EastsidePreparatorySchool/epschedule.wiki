@@ -1,14 +1,8 @@
 # EPSchedule wiki
 
-### Maintainer:
-- Kalie Uberti ([@kuberti](https://github.com/kuberti))
+## Important Links
+* [Dashboards](Dashboards)
+* [GCP Console](https://console.cloud.google.com/home/dashboard?project=epschedule-v2)
+* [Staff](Staff)
 
-### Emeritus:
-- Gavin Uberti ([@guberti](https://github.com/guberti))
-
-### Advisors:
-- Justin Uberti ([@juberti](https://github.com/juberti))
-- Jonathan Briggs ([@JonBriggs](https://github.com/JonBriggs))
-
-[List of all contributors](https://github.com/guberti/epschedule/graphs/contributors)
 
