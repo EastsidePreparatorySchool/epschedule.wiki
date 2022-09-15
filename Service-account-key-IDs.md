@@ -1,4 +1,6 @@
-- kuberti: `3445`
-- juberti: `b74d`
-- guberti: `5a7c`
+- **@kuberti**: `3445`
+- **@juberti**: `b74d`
+- **@guberti**: `5a7c`
+- **@thesuperRL**: `0f7a`
 - Github Actions: `e3ae`
+- readonly: `eb94`
