@@ -1,8 +1,11 @@
 ### Maintainer:
-- Kalie Uberti ([@kuberti](https://github.com/kuberti))
+- Ryan Li ([@thesuperRL](https://github.com/thesuperRL))
+- Alina Uberti ([@auberti](https://github.com/auberti))
+- Angad Josan ([@ajosan25](https://github.com/ajosan25))
 
 ### Emeritus:
 - Gavin Uberti ([@guberti](https://github.com/guberti))
+- Kalie Uberti ([@kuberti](https://github.com/kuberti))
 
 ### Advisors:
 - Justin Uberti ([@juberti](https://github.com/juberti))
